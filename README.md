@@ -1,4 +1,4 @@
-# GTA IV on the Web
+.# GTA IV on the Web
 
 **Grand Theft Auto IV (Xbox 360) running in a web browser**: the real game, recompiled to WebAssembly, drawn with WebGPU, played from your own copy of the disc.
 
